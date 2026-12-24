@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Al Amana is a Hajj and Umrah travel agency in Dar es Salaam, Tanzania. We offer well-organised packages, trusted guidance and dedicated care from booking to return. Our experienced team is here to help make your Hajj and Umrah journey organised, meaningful and peaceful. Enquire today for more details.">
+<title>Umrah & Hajj Packages from Tanzania | Al Amana</title>
+<link rel="icon" type="image/png" href="images/fav icon.png">
+<link rel="apple-touch-icon" href="images/fav icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+[hidden]{display:none!important}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px;max-width:1100px;margin:45px auto 0}
+.card{background:var(--white);border:1px solid var(--border);border-top:3px solid var(--gold);border-radius:14px;padding:26px;font-size:13px}
+.card h3,.acc summary{font:700 23px "Cormorant Garamond",serif}
+.acc{max-width:850px;margin:45px auto 0}
+.acc details{background:var(--white);border:1px solid var(--border);border-radius:14px;margin-bottom:12px;overflow:hidden}
+.acc summary{cursor:pointer;padding:18px 24px}
+.acc details[open]{border-color:var(--gold)}
+.acc details[open] summary{background:var(--cream);color:var(--gold)}
+.acc .body{padding:20px 26px;font-size:14px}
+.acc li{margin:0 0 8px 18px}
+.dua{text-align:center;margin-top:16px;padding:16px;border:1px solid var(--light-gold);border-radius:12px}
+.dua b{display:block;font:400 27px/2 "Amiri",serif;color:var(--gold)}
+.orn{display:flex;justify-content:center;align-items:center;gap:18px;color:var(--gold);font-size:28px;margin-bottom:22px}
+.orn::before,.orn::after{content:"";width:min(120px,22vw);height:1px;background:var(--gold)}
+.train{max-width:680px;margin:65px auto 0;text-align:center}
+.train h3{font:600 clamp(30px,4vw,38px)/1.3 "Cormorant Garamond",serif;margin-bottom:12px}
+.train p:last-child{color:var(--muted);font-size:15px;line-height:2}
+
+/* FULL-WIDTH OPENING */
+.hero{display:flex;align-items:center;justify-content:center;min-height:680px;padding:90px 20px;text-align:center}
+.hero .hero-visual{position:absolute;inset:0;width:100%;max-width:none;margin:0;padding:0}
+.hero .islamic-arch{height:100%;border:0;border-radius:0;padding:0;box-shadow:none}
+.hero .islamic-arch img{object-position:center 65%}
+.hero-visual::after{content:"";position:absolute;inset:0;z-index:3;background:rgba(20,14,5,.62)}
+.hero .hero-content{position:relative;z-index:4;max-width:800px;margin:auto;color:#fff}
+.hero .eyebrow,.hero .bismillah,.hero h1 em,.hero-bottom strong{color:#efd18a}
+.hero .hero-description,.hero-bottom span{color:#f3eee2;margin-inline:auto}
+.hero-buttons,.hero-bottom{justify-content:center}
+.hero .outline-button{color:#fff;border-color:#efd18a}
+
+/* WHY CHOOSE US */
+.why-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:1100px;margin:auto;border-top:1px solid var(--light-gold)}
+.why-grid>div{padding:40px 28px;text-align:center;border-bottom:1px solid var(--light-gold)}
+.why-grid>div:hover{background:var(--cream)}
+.why-grid b{display:block;font:400 38px/1.8 "Amiri",serif;color:var(--gold)}
+.why-grid h3{font:600 27px "Cormorant Garamond",serif;margin-bottom:8px}
+.why-grid p{color:var(--muted);font-size:13px;line-height:1.9}
+.knowledge .knowledge-banner{background:none;color:var(--ink);padding:90px 10px 0;margin:0}
+.knowledge .knowledge-banner h2{font:500 clamp(36px,5vw,58px)/1.25 "Cormorant Garamond",serif}
+.knowledge .knowledge-banner h2 em{color:var(--gold)}
+.knowledge .knowledge-banner p{color:var(--muted);font-size:14px}
+
+/* AYAH SLIDESHOW */
+.ayat{padding:50px 20px 100px;text-align:center}
+.ayat>h2{font:italic 500 30px "Cormorant Garamond",serif;color:var(--muted);margin-bottom:25px}
+.frame{display:grid;max-width:850px;margin:auto;padding:45px 10px;border-block:1px solid var(--border)}
+.frame blockquote{grid-area:1/1;align-self:center;min-width:0;opacity:0;visibility:hidden;transform:translateX(40px);transition:.9s}
+.frame blockquote.on{opacity:1;visibility:visible;transform:none}
+.frame .ar{font:400 clamp(30px,4.5vw,46px)/2 "Amiri",serif;color:var(--gold)}
+.frame .en{font:italic 500 clamp(21px,2.6vw,28px)/1.5 "Cormorant Garamond",serif;margin:16px 0}
+.frame cite{font-style:normal;font-size:12px;color:var(--muted)}
+.dots{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:12px;margin-top:28px}
+.dots button{width:9px;height:9px;padding:0;border:1px solid var(--gold);border-radius:50%;background:none;cursor:pointer}
+.dots button.on{background:var(--gold)}
+.dots #pause{width:auto;height:auto;padding:0 8px;border:0;color:var(--muted);font-size:11px}
+
+/* CONTACT */
+.rv{padding:100px 6%;background:var(--cream)}
+.cx{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:70px;max-width:1100px;margin:auto;align-items:start}
+.rv h2{font:500 clamp(36px,4.5vw,52px)/1.15 "Cormorant Garamond",serif;margin-bottom:18px}
+.cx-lead{color:var(--muted);margin-bottom:30px}
+.cx-row{padding:18px 0;border-top:1px solid var(--border)}
+.cx-row small{display:block;color:var(--gold);font-weight:700;font-size:11px;letter-spacing:2px}
+.cx-row a{display:block;font-size:17px;font-weight:600;padding:3px 0}
+.rv form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;background:var(--white);padding:45px;border-radius:6px;border-top:3px solid var(--gold);box-shadow:0 25px 60px rgba(60,45,10,.1)}
+.rv .full{grid-column:1/-1}
+.rv h3{font:600 32px "Cormorant Garamond",serif}
+.rv label{display:block;font-size:13px;font-weight:700}
+.rv input,.rv select,.rv textarea,.rv .cc-btn{display:block;width:100%;min-width:0;margin-top:7px;padding:14px;border:1px solid var(--border);border-radius:6px;background:var(--cream);color:var(--ink);font:500 16px "Manrope",sans-serif}
+.rv input:focus,.rv select:focus,.rv textarea:focus{outline:2px solid var(--gold);border-color:transparent}
+.rv .send{padding:17px;border:0;border-radius:6px;background:#1b1915;color:#e9cf8b;font:700 15px "Manrope",sans-serif;letter-spacing:1px;cursor:pointer}
+.phone{display:flex;gap:10px}
+.cc{position:relative;flex-shrink:0}
+.rv .cc-btn{width:auto;height:calc(100% - 7px);padding:0 14px;cursor:pointer}
+.cc-panel{position:absolute;top:calc(100% + 8px);left:0;z-index:20;width:min(290px,75vw);padding:10px;background:#fffdf8;border:1px solid #c9a45c;border-radius:12px;box-shadow:0 20px 45px rgba(0,0,0,.15)}
+.rv .cc-panel input{margin:0;padding:10px;background:#fff;color:#292722}
+.cc-list{max-height:230px;overflow-y:auto;margin-top:8px}
+.cc-list button{display:flex;justify-content:space-between;width:100%;padding:10px;border:0;border-radius:6px;background:none;color:#292722;font-size:14px;cursor:pointer}
+.cc-list button:hover{background:#f3e8c8}
+
+/* FOOTER */
+.ft3{background:radial-gradient(ellipse at top,#35301f,#161410 65%);color:#bdb7aa;padding:80px 6% 100px;font-size:14px;border-top:3px double #c9a45c}
+.ft3-top{text-align:center;max-width:700px;margin:auto}
+.ft3-top .ar{font:400 38px/1.8 "Amiri",serif;color:#e9cf8b}
+.ft3-top h2{font:italic 500 clamp(32px,4.5vw,48px)/1.2 "Cormorant Garamond",serif;color:#fbf5e6;margin:8px 0 28px}
+.ft3-cta{display:inline-block;padding:15px 38px;border-radius:40px;background:linear-gradient(120deg,#c39a43,#efd795);color:#161410;font-weight:800}
+.ft3 .orn{max-width:1100px;margin:60px auto}
+.ft3 .orn::before,.ft3 .orn::after{width:auto;flex:1;background:linear-gradient(90deg,transparent,#c9a45c)}
+.ft3 .orn::after{transform:scaleX(-1)}
+.ft3-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.3fr;max-width:1100px;margin:auto}
+.ft3-grid>*{padding:0 28px;border-left:1px solid rgba(201,164,92,.22)}
+.ft3-grid>:first-child{border:0;padding-left:0}
+.ft3 img{width:230px;height:88px;object-fit:contain;background:#fffdf8;padding:12px;border-radius:50px 50px 10px 10px;margin-bottom:18px}
+.ft3 h4{font:600 24px "Cormorant Garamond",serif;color:#e9cf8b;margin-bottom:16px}
+.ft3-grid a{display:block;padding:6px 0;transition:.25s}
+.ft3-grid a:hover{color:#efd795;transform:translateX(5px)}
+.ft3 address{font-style:normal;margin-bottom:10px;line-height:1.9}
+.soc{display:flex;gap:12px;margin-top:20px}
+.soc a{display:grid;place-items:center;width:44px;height:44px;border:1px solid #c9a45c;border-radius:50%;color:#e9cf8b}
+.soc a:hover{background:#e9cf8b;color:#161410}
+.soc svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8}
+.ft3-end{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;max-width:1100px;margin:55px auto 0;padding-top:25px;border-top:1px solid rgba(201,164,92,.22);font-size:12px}
+
+/* MENU PAGES */
+.pv{padding:95px 22px 50px;text-align:center}
+.pv-word{font:400 40px "Amiri",serif;color:var(--gold);margin-bottom:18px}
+.pv h1{font:500 clamp(40px,6vw,70px)/1.15 "Cormorant Garamond",serif;max-width:850px;margin:auto}
+.pv h1 em{display:block;color:var(--gold)}
+.pv-lead{max-width:620px;margin:25px auto 50px;color:var(--muted);font-size:16px;line-height:2}
+.pv-points{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;max-width:950px;margin:auto;padding:25px 0;border-block:1px solid var(--border)}
+.pv-points h3{font:600 26px "Cormorant Garamond",serif}
+.pv-points p{color:var(--muted);font-size:13px}
+.navigation a.here{color:var(--gold)}
+.on-page .section-heading,.on-page .rv h2{display:none}
+
+@media(max-width:1000px){
+.menu-button{display:block}
+.navigation{position:absolute;top:100%;left:0;right:0;margin:0;display:none;flex-direction:column;align-items:stretch;gap:0;padding:15px 7%;background:var(--white);max-height:calc(100vh - 85px);overflow-y:auto}
+.navigation.active{display:flex}
+}
+@media(max-width:850px){
+.cx{grid-template-columns:minmax(0,1fr);gap:40px}
+.why-grid{grid-template-columns:1fr 1fr}
+.ft3-grid{grid-template-columns:1fr 1fr;row-gap:40px}
+.ft3-grid>*,.ft3-grid>:first-child{border:0;padding:0 10px}
+}
+@media(max-width:700px){.package-grid,.trust-strip,.pv-points{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:550px){
+.rv{padding:65px 16px}
+.rv form{grid-template-columns:minmax(0,1fr);padding:28px 18px}
+.rv form>label{grid-column:1/-1}
+.why-grid,.ft3-grid{grid-template-columns:1fr}
+.ft3-grid{text-align:center}
+.soc{justify-content:center}
+.brand{width:165px}
+.nav-actions{display:flex;gap:8px}
+}
+</style>
+</head>
+<body>
+<div class="welcome-popup" id="welcomePopup">
+  <button class="popup-close" id="closeWelcome" aria-label="Close">&times;</button>
+  <div class="popup-icon">✧</div>
+  <p class="popup-arabic">الصادق الأمين ﷺ</p>
+  <p class="popup-subtitle">THE TRUTHFUL • THE TRUSTWORTHY</p>
+  <div class="popup-divider"></div>
+  <h2>Welcome to Al Amana</h2>
+  <p>May Allah bless your journey, guide your steps and accept your acts of worship.</p>
+  <button id="welcomeContinue" class="popup-button">CONTINUE</button>
+</div>
+<div class="popup-backdrop" id="popupBackdrop"></div>
+<div class="topline">AL AMANA · HAJJ, UMRAH AND TRAVEL SERVICES LTD</div>
+
+<header class="header">
+  <a href="#home" class="brand"><img src="images/Al Amana Gold Logo with Tagline.png" alt="Al Amana logo"></a>
+  <nav class="navigation" id="navigation"><a href="#home">Home</a><a href="#about">About us</a><a href="#services">Services</a><a href="#packages">Packages</a><a href="#umrah-guide">Umrah guide</a><a href="#contact">Contact</a></nav>
+  <div class="nav-actions">
+    <button id="themeToggle" class="theme-button" aria-label="Toggle dark mode">☾</button>
+    <button id="menuButton" class="menu-button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="eyebrow">YOUR JOURNEY OF FAITH, OUR TRUSTED CARE</p>
+    <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+    <h1>A sacred journey.<br><em>A promise of trust.</em></h1>
+    <p class="hero-description">From the first enquiry to your return home, Al Amana is here to help make your Hajj and Umrah journey organised, meaningful and peaceful.</p>
+    <div class="hero-buttons"><a href="#packages" class="button gold-button">Explore packages ↗</a><a href="#contact" class="button outline-button">Speak to our team</a></div>
+    <div class="hero-bottom">
+      <div><strong>TRUST</strong><span>Our foundation</span></div>
+      <div><strong>CARE</strong><span>Our responsibility</span></div>
+      <div><strong>FAITH</strong><span>Our inspiration</span></div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="islamic-arch"><img src="images/Golden Twilight at the Grand Mosque.png" alt="The Kaaba in Makkah"></div>
+  </div>
+</section>
+
+<section class="trust-strip">
+  <div><span>✧</span><strong>Guidance</strong><small>Support throughout your journey</small></div>
+  <div><span>♡</span><strong>Care</strong><small>Attention to every detail</small></div>
+  <div><span>☾</span><strong>Preparation</strong><small>In-person Umrah practice before you travel</small></div>
+</section>
+
+<section class="section about" id="about">
+  <div class="section-heading"><p class="eyebrow">THE MEANING BEHIND OUR NAME</p><h2>Al Amana — <em>Trust is our responsibility.</em></h2></div>
+  <div class="about-grid">
+    <div class="about-image"><div class="islamic-arch small-arch"><img src="images/4B747554-4377-422B-A55C-2BAE11FF8615.PNG" alt="Masjid Nabawi in Madinah"></div></div>
+    <div class="about-text">
+      <h3>A name inspired by <span>honesty and trust.</span></h3>
+      <p>The name Al Amana represents trust, honesty, integrity and the responsibility of keeping what has been entrusted to us.</p>
+      <p>Prophet Muhammad ﷺ was known as <strong>As-Sadiq Al-Amin</strong>, the truthful and the trustworthy. His example reminds us to be honest and to fulfil our responsibilities.</p>
+      <p>Hajj and Umrah are deeply personal acts of worship. Our responsibility is to help you prepare with peace of mind.</p>
+      <a href="#contact" class="text-link">Begin your journey with us ↗</a>
+    </div>
+  </div>
+  <div class="cards">
+    <div class="card"><h3>Clear communication</h3>Ask us what is included and what is not before you book.</div>
+    <div class="card"><h3>Honest guidance</h3>We help you choose the journey that suits your needs and budget.</div>
+    <div class="card"><h3>Thorough preparation</h3>Learn and practise the rites before you depart.</div>
+  </div>
+</section>
+
+<section class="section services" id="services">
+  <div class="section-heading"><p class="eyebrow">WHAT WE OFFER</p><h2>Every detail, <em>thoughtfully arranged.</em></h2></div>
+  <div class="services-grid">
+    <article class="service-card"><span>✈</span><h3>Flight arrangements</h3><p>Support with flight planning and travel arrangements.</p></article>
+    <article class="service-card"><span>⌂</span><h3>Accommodation</h3><p>Hotel arrangements in Makkah and Madinah.</p></article>
+    <article class="service-card"><span>✧</span><h3>Visa assistance</h3><p>Guidance with visa and travel documentation.</p></article>
+    <article class="service-card"><span>☾</span><h3>Umrah guidance</h3><p>Preparation and guidance on the rites of Umrah.</p></article>
+    <article class="service-card"><span>⌖</span><h3>Ziyarah</h3><p>Visits to significant historical sites.</p></article>
+    <article class="service-card"><span>♡</span><h3>Pilgrim support</h3><p>Assistance and communication throughout your journey.</p></article>
+  </div>
+</section>
+
+<section class="section packages" id="packages">
+  <div class="section-heading"><p class="eyebrow">YOUR NEXT JOURNEY</p><h2>Upcoming <em>Umrah packages.</em></h2></div>
+  <div class="package-grid">
+    <article class="package-card">
+      <div class="package-top"><span>AL AMANA</span><span>UMRAH</span></div>
+      <p class="package-label">JANUARY DEPARTURE</p><h3>January Umrah</h3>
+      <div class="package-date">19 January – 29 January 2027</div>
+      <div class="package-divider"></div><h4>PACKAGE INCLUDES</h4>
+      <ul><li>Return flight ticket</li><li>6 nights accommodation in Makkah</li><li>7 nights accommodation in Madinah</li><li>Ground transportation</li><li>Visa and travel assistance</li><li>Ziyarah / historical visits</li></ul>
+      <div class="package-price"><small>ADVERTISED PRICE</small><strong>USD 1,650</strong></div>
+      <a class="package-button" href="https://wa.me/255795333313?text=I%20would%20like%20details%20about%20the%20January%202027%20Umrah%20package.">ENQUIRE NOW ↗</a>
+    </article>
+    <article class="package-card featured">
+      <div class="featured-label">RAMADHAN SPECIAL</div>
+      <div class="package-top"><span>AL AMANA</span><span>UMRAH</span></div>
+      <p class="package-label">SPECIAL DEPARTURES</p><h3>Ramadhan Umrah</h3>
+      <div class="package-date">Two travel options</div><div class="package-divider"></div>
+      <div class="ramadan-option"><h4>Ramadhan package</h4><p>09 – 23 Ramadhan</p><p>5-star hotel</p><strong>USD 3,250</strong></div>
+      <div class="ramadan-option"><h4>Standard package</h4><p>23 February – 11 March</p><p>4-star hotel</p><strong>USD 3,300</strong></div>
+      <a class="package-button" href="https://wa.me/255795333313?text=I%20would%20like%20details%20about%20the%20Ramadhan%20Umrah%20package.">ENQUIRE NOW ↗</a>
+    </article>
+  </div>
+  <p class="package-note">Please contact Al Amana to confirm current prices, dates, hotel details and availability.</p>
+  <div class="cards">
+    <div class="card"><h3>1. Enquire</h3>Call or message us.</div>
+    <div class="card"><h3>2. Confirm</h3>Check dates, hotels, price and payment terms.</div>
+    <div class="card"><h3>3. Prepare</h3>Submit your documents and join the practice session.</div>
+    <div class="card"><h3>4. Travel</h3>Depart with your guidance and travel details.</div>
+  </div>
+</section>
+
+<section class="section guide" id="umrah-guide">
+  <div class="section-heading"><p class="eyebrow">LEARN BEFORE YOU DEPART</p><h2>Understanding the <em>Umrah journey.</em></h2><p>Tap each step to learn more.</p></div>
+  <div class="acc">
+    <details open><summary>Before you travel</summary><div class="body"><ul><li>Make sincere intention, repent and settle your debts where you can.</li><li>Check your passport, visa and any required vaccinations.</li><li>Pack Ihram, comfortable footwear, medicines and unscented toiletries.</li></ul></div></details>
+    <details><summary>1. Ihram and intention</summary><div class="body">Bathe, put on Ihram and make your intention at or before the Miqat. Pilgrims flying to Jeddah and going first to Makkah are usually told on the flight when they near the Miqat. Those visiting Madinah first enter Ihram at Dhul Hulayfah.<div class="dua"><b lang="ar" dir="rtl">لَبَّيْكَ اللَّهُمَّ عُمْرَةً</b>Here I am, O Allah, for Umrah.</div></div></details>
+    <details><summary>2. Restrictions of Ihram</summary><div class="body"><ul><li>No cutting hair or nails, and no perfume.</li><li>No marital relations or marriage contracts, and no hunting.</li><li>Men do not wear fitted clothing or cover their heads.</li><li>Women do not wear the niqab or gloves.</li></ul></div></details>
+    <details><summary>3. The Talbiyah</summary><div class="body"><div class="dua"><b lang="ar" dir="rtl">لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لَا شَرِيكَ لَكَ</b>Here I am, O Allah, here I am. You have no partner. All praise, favour and dominion are Yours. You have no partner.</div></div></details>
+    <details><summary>4. Tawaf</summary><div class="body">Make seven circuits of the Kaaba, keeping it on your left, starting and ending at the Black Stone. Do not push others. Then pray two rak'ahs, behind Maqam Ibrahim if possible, and drink Zamzam.<div class="dua"><b lang="ar" dir="rtl">رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ</b>Recited between the Yemeni Corner and the Black Stone.</div></div></details>
+    <details><summary>5. Sa'i between Safa and Marwah</summary><div class="body">Begin at Safa and finish at Marwah. Each one-way walk counts as one length, for seven in total.<div class="dua"><b lang="ar" dir="rtl">إِنَّ الصَّفَا وَالْمَرْوَةَ مِن شَعَائِرِ اللَّهِ</b>Indeed, Safa and Marwah are among the symbols of Allah (2:158).</div></div></details>
+    <details><summary>6. Halq or Taqsir</summary><div class="body">Men shave or shorten their hair. Women trim about a fingertip's length. Your Umrah is then complete.</div></details>
+    <details><summary>Tips for a peaceful Umrah</summary><div class="body"><ul><li>Drink water often and rest when you need to.</li><li>Keep your hotel details with you and agree a meeting point with your group.</li><li>Be patient and gentle in crowds.</li><li>Make du'a in your own language. Your Lord understands you.</li></ul></div></details>
+  </div>
+  <div class="train"><div class="orn">۞</div><h3>Demonstration and practice, in person</h3><p>Once all your travel arrangements are complete, a scholar will take you through a demonstration and practice of the rites before you travel, with time to ask your questions.</p></div>
+</section>
+
+<section class="section knowledge" id="why">
+  <div class="section-heading">
+    <p class="eyebrow">WHY CHOOSE US</p>
+    <h2>Your pilgrimage is <em>an amanah.</em></h2>
+    <p>Our name means a trust that must be honoured. These are the values we strive to bring to every pilgrim.</p>
+  </div>
+  <div class="why-grid">
+    <div><b lang="ar" dir="rtl">الأَمَانَة</b><h3>Amanah · Trust</h3><p>Your money, your documents and your hopes are a trust in our hands, and we aim to guard them with care.</p></div>
+    <div><b lang="ar" dir="rtl">الصِّدْق</b><h3>Sidq · Truthfulness</h3><p>We strive to tell you plainly what your package includes and what it does not.</p></div>
+    <div><b lang="ar" dir="rtl">الإِخْلَاص</b><h3>Ikhlas · Sincerity</h3><p>We wish to serve the guests of Allah for His sake, not only as a business.</p></div>
+    <div><b lang="ar" dir="rtl">الإِحْسَان</b><h3>Ihsan · Excellence</h3><p>We seek to do our work beautifully, paying attention to the small details.</p></div>
+    <div><b lang="ar" dir="rtl">الرَّحْمَة</b><h3>Rahmah · Compassion</h3><p>Elderly and first-time pilgrims deserve patience, gentleness and time.</p></div>
+    <div><b lang="ar" dir="rtl">العِلْم</b><h3>'Ilm · Knowledge</h3><p>A scholar leads an in-person practice so that you can worship with confidence.</p></div>
+  </div>
+  <div class="knowledge-banner"><div class="orn">۞</div><h2>Prepare your luggage.<br><em>And prepare your heart.</em></h2><p>May Allah accept the worship of every pilgrim. Ameen.</p></div>
+</section>
+
+<section class="ayat">
+  <div class="orn">✦</div>
+  <h2>Words for the heart</h2>
+  <div class="frame">
+    <blockquote class="on"><p class="ar" lang="ar" dir="rtl">وَلِلَّهِ عَلَى النَّاسِ حِجُّ الْبَيْتِ مَنِ اسْتَطَاعَ إِلَيْهِ سَبِيلًا</p><p class="en">Pilgrimage to the House is a duty to Allah for all who are able to make the journey.</p><cite>Surah Ali 'Imran 3:97</cite></blockquote>
+    <blockquote><p class="ar" lang="ar" dir="rtl">وَأَذِّن فِي النَّاسِ بِالْحَجِّ يَأْتُوكَ رِجَالًا</p><p class="en">And proclaim to the people the Hajj; they will come to you on foot.</p><cite>Surah Al-Hajj 22:27</cite></blockquote>
+    <blockquote><p class="ar" lang="ar" dir="rtl">وَأَتِمُّوا الْحَجَّ وَالْعُمْرَةَ لِلَّهِ</p><p class="en">And complete the Hajj and Umrah for Allah.</p><cite>Surah Al-Baqarah 2:196</cite></blockquote>
+    <blockquote><p class="ar" lang="ar" dir="rtl">وَتَزَوَّدُوا فَإِنَّ خَيْرَ الزَّادِ التَّقْوَىٰ</p><p class="en">And take provisions, but indeed, the best provision is Taqwa.</p><cite>Surah Al-Baqarah 2:197</cite></blockquote>
+    <blockquote><p class="ar" lang="ar" dir="rtl">وَإِذْ جَعَلْنَا الْبَيْتَ مَثَابَةً لِّلنَّاسِ وَأَمْنًا</p><p class="en">And We made the House a place of return for the people and a place of safety.</p><cite>Surah Al-Baqarah 2:125</cite></blockquote>
+    <blockquote><p class="ar" lang="ar" dir="rtl">أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ</p><p class="en">Truly, in the remembrance of Allah do hearts find rest.</p><cite>Surah Ar-Ra'd 13:28</cite></blockquote>
+    <blockquote><p class="ar" lang="ar" dir="rtl">فَإِنِّي قَرِيبٌ أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ</p><p class="en">I am near. I answer the call of the caller when he calls upon Me.</p><cite>Surah Al-Baqarah 2:186</cite></blockquote>
+    <blockquote><p class="ar" lang="ar" dir="rtl">الْعُمْرَةُ إِلَى الْعُمْرَةِ كَفَّارَةٌ لِمَا بَيْنَهُمَا</p><p class="en">One Umrah to the next is an expiation for what comes between them.</p><cite>Hadith: Bukhari and Muslim</cite></blockquote>
+  </div>
+  <div class="dots"><button type="button" id="pause">Pause</button></div>
+</section>
+
+<section class="section services">
+  <div class="section-heading"><p class="eyebrow">GOOD TO KNOW</p><h2>Common <em>questions.</em></h2></div>
+  <div class="acc">
+    <details><summary>What documents do I need?</summary><div class="body">Usually a passport with at least six months of validity, photos and vaccination records. Our team will confirm the current requirements.</div></details>
+    <details><summary>Can elderly pilgrims travel?</summary><div class="body">Tell us about mobility or health needs before booking, and speak to your doctor before you travel.</div></details>
+    <details><summary>How do I book?</summary><div class="body">Send the form below or call us.</div></details>
+  </div>
+</section>
+
+<section class="rv" id="contact">
+  <div class="cx">
+    <div>
+      <h2>Your journey begins with a conversation</h2>
+      <p class="cx-lead">Send us your plans and our team will talk you through the next steps.</p>
+      <div class="cx-row"><small>CALL US</small><a href="tel:+255795333313">+255 795 333 313</a><a href="tel:+255745440202">+255 745 440 202</a><a href="tel:+255715150000">+255 715 150 000</a></div>
+      <div class="cx-row"><small>VISIT US</small>22, 3rd Floor, Lumumba Complex,<br>Mafia/Lumumba Street, Dar es Salaam</div>
+    </div>
+    <form id="enquiryForm">
+      <h3 class="full">Send an enquiry</h3>
+      <label class="full">Full name<input name="name" autocomplete="name" required></label>
+      <div class="full">
+        <label for="phone">Phone number</label>
+        <div class="phone">
+          <div class="cc">
+            <button type="button" class="cc-btn" aria-label="Choose country code">🇹🇿 +255 ▾</button>
+            <div class="cc-panel" hidden><input type="search" id="ccSearch" placeholder="Search country" aria-label="Search country"><div class="cc-list"></div></div>
+          </div>
+          <input id="phone" name="phone" type="tel" placeholder="712 345 678" required>
+        </div>
+      </div>
+      <label>Package<select name="package"><option>Not sure yet</option><option>January Umrah</option><option>Ramadhan Umrah (5-star)</option><option>Standard Umrah (4-star)</option><option>Another date</option><option>Hajj</option></select></label>
+      <label>Travellers<input name="travellers" type="number" min="1" value="1" required></label>
+      <label class="full">Anything we should know?<textarea name="message" rows="3"></textarea></label>
+      <button class="send full" type="submit">Send on WhatsApp</button>
+    </form>
+  </div>
+</section>
+<footer class="ft4">
+  <div class="ft4-grid">
+    <div class="ft4-brand">
+      <img src="images/Al Amana Gold Logo with Tagline.png" alt="Al Amana logo">
+      <p>Serving pilgrims with sincerity and trust, from your first enquiry to your return home.</p>
+    </div>
+
+    <nav>
+      <h4>Explore</h4>
+      <a href="#home">Home</a>
+      <a href="#about">About us</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <nav>
+      <h4>Pilgrimage</h4>
+      <a href="#packages">Umrah packages</a>
+      <a href="#umrah-guide">Umrah guide</a>
+      <a href="#contact">Hajj enquiries</a>
+    </nav>
+
+    <div class="ft4-contact">
+      <h4>Visit or call us</h4>
+      <a href="tel:+255795333313"><i>✆</i>+255 795 333 313</a>
+      <a href="tel:+255745440202"><i>✆</i>+255 745 440 202</a>
+      <a href="tel:+255715150000"><i>✆</i>+255 715 150 000</a>
+      <address><i>⌖</i><span>22, 3rd Floor, Lumumba Complex,<br>Mafia/Lumumba Street, Dar es Salaam</span></address>
+      <div class="ft4-social">
+        <a href="https://www.instagram.com/al.amanatz" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://youtube.com/@alamanahajjumraandtravelservic" target="_blank" rel="noopener">YouTube</a>
+        <a id="emailLink" hidden>Email</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="ft4-end">
+    <p class="ft4-dua" lang="ar" dir="rtl">تَقَبَّلَ اللَّهُ مِنَّا وَمِنْكُمْ</p>
+    <p>Bridging destinations with trust</p>
+    <small>© <span id="year"></span> Al Amana Hajj, Umrah and Travel Services Ltd.</small>
+  </div>
+</footer>
+<a class="whatsapp-float" href="https://wa.me/255795333313" aria-label="WhatsApp Al Amana">✆</a>
+
+<script>
+// PUT YOUR EMAIL BETWEEN THE QUOTES
+const EMAIL = "";
+
+const $ = (id) => document.getElementById(id);
+const q = (s) => document.querySelector(s);
+const nav = $("navigation");
+
+if (EMAIL) { $("emailLink").href = "mailto:" + EMAIL; $("emailLink").hidden = false; }
+$("menuButton").onclick = () => $("menuButton").setAttribute("aria-expanded", nav.classList.toggle("active"));
+nav.querySelectorAll("a").forEach(a => a.onclick = () => nav.classList.remove("active"));
+
+function setTheme(dark) {
+  document.body.classList.toggle("dark", dark);
+  $("themeToggle").textContent = dark ? "☀" : "☾";
+}
+setTheme(localStorage.getItem("alAmanaTheme") === "dark");
+$("themeToggle").onclick = () => {
+  const dark = !document.body.classList.contains("dark");
+  setTheme(dark);
+  localStorage.setItem("alAmanaTheme", dark ? "dark" : "light");
+};
+$("year").textContent = new Date().getFullYear();
+
+const popup = [$("welcomePopup"), $("popupBackdrop")];
+setTimeout(() => popup.forEach(el => el.classList.add("show")), 500);
+[$("closeWelcome"), $("welcomeContinue"), $("popupBackdrop")].forEach(el =>
+  el.onclick = () => popup.forEach(p => p.classList.remove("show")));
+
+// Country picker
+let code = "+255";
+const panel = q(".cc-panel"), list = q(".cc-list"), btn = q(".cc-btn");
+"🇹🇿,255,Tanzania|🇰🇪,254,Kenya|🇺🇬,256,Uganda|🇷🇼,250,Rwanda|🇧🇮,257,Burundi|🇸🇴,252,Somalia|🇪🇹,251,Ethiopia|🇨🇩,243,DR Congo|🇿🇲,260,Zambia|🇲🇼,265,Malawi|🇲🇿,258,Mozambique|🇿🇦,27,South Africa|🇸🇦,966,Saudi Arabia|🇦🇪,971,UAE|🇴🇲,968,Oman|🇶🇦,974,Qatar|🇬🇧,44,United Kingdom|🇺🇸,1,USA / Canada|🇮🇳,91,India|🇵🇰,92,Pakistan|🌍,,Other (type your code)"
+.split("|").forEach(row => {
+  const [flag, num, name] = row.split(",");
+  const b = document.createElement("button");
+  b.type = "button";
+  b.innerHTML = `<span>${flag} ${name}</span><b>${num ? "+" + num : ""}</b>`;
+  b.onclick = () => {
+    code = num ? "+" + num : "";
+    btn.textContent = `${flag} ${code || "Other"} ▾`;
+    panel.hidden = true;
+    $("phone").focus();
+  };
+  list.append(b);
+});
+btn.onclick = () => { panel.hidden = !panel.hidden; if (!panel.hidden) $("ccSearch").focus(); };
+$("ccSearch").oninput = (e) => [...list.children].forEach(b =>
+  b.hidden = !b.textContent.toLowerCase().includes(e.target.value.toLowerCase()));
+$("ccSearch").onkeydown = (e) => { if (e.key === "Enter") e.preventDefault(); };
+document.addEventListener("click", (e) => { if (!e.target.closest(".cc")) panel.hidden = true; });
+
+$("enquiryForm").onsubmit = (e) => {
+  e.preventDefault();
+  const d = new FormData(e.target);
+  const number = code ? d.get("phone").replace(/^0/, "") : d.get("phone");
+  const text = `Assalamu alaikum, I would like to make an enquiry.
+Name: ${d.get("name")}
+Phone: ${code} ${number}
+Package: ${d.get("package")}
+Travellers: ${d.get("travellers")}
+Message: ${d.get("message") || "-"}`;
+  window.open(`https://wa.me/255795333313?text=${encodeURIComponent(text)}`, "_blank", "noopener");
+};
+
+// Ayah slideshow
+const slides = document.querySelectorAll(".frame blockquote");
+let current = 0, timer;
+const dots = [...slides].map((_, n) => {
+  const b = document.createElement("button");
+  b.type = "button";
+  b.setAttribute("aria-label", "Show quote " + (n + 1));
+  b.onclick = () => show(n);
+  $("pause").before(b);
+  return b;
+});
+function show(n) {
+  slides[current].classList.remove("on");
+  dots[current].classList.remove("on");
+  current = n % slides.length;
+  slides[current].classList.add("on");
+  dots[current].classList.add("on");
+}
+function play() {
+  timer = setInterval(() => show(current + 1), 6000);
+  $("pause").textContent = "Pause";
+}
+$("pause").onclick = () => {
+  if (timer) { clearInterval(timer); timer = null; $("pause").textContent = "Play"; }
+  else play();
+};
+show(0);
+play();
+
+// MENU PAGES: Arabic word, heading, gold line, introduction, highlights
+const views = {
+  "about": ["أمانة", "Your trust,", "our honour",
+    "Behind every booking is a prayer, a family and often years of saving. We want to treat each one with the care it deserves.",
+    [["Sincerity", "Serving for the sake of Allah."], ["Honesty", "Plain answers to your questions."], ["Compassion", "Patience with every pilgrim."]]],
+  "services": ["خدمة", "Leave the planning to us,", "give your heart to worship",
+    "We help arrange the practical side of your pilgrimage so you can prepare for what matters most.",
+    [["Arranged", "Flights, stays and transport."], ["Guided", "Help with your documents."], ["Prepared", "In-person practice before departure."]]],
+  "packages": ["رحلة", "Whenever your heart is ready,", "we are ready to help",
+    "Travel at the time that suits you, whether on your own, with family or as a group. Tell us your dates and we will plan with you.",
+    [["Your dates", "Ask about the time you prefer."], ["Your company", "Solo, family or group."], ["Your comfort", "Discuss hotels and budget."]]],
+  "umrah-guide": ["علم", "Seek knowledge,", "then walk with certainty",
+    "A little learning before you leave brings calm when you arrive. Take your time with each rite.",
+    [["Read", "Explore the steps below."], ["Ask", "Bring your questions to us."], ["Practise", "Rehearse the rites with a scholar."]]],
+  "contact": ["سلام", "A warm welcome", "begins with Salaam",
+    "Whether you are ready to book or only wondering where to start, we would love to hear from you.",
+    [["Call", "Speak with our team."], ["Write", "Send your details on WhatsApp."], ["Visit", "Lumumba Complex, 3rd Floor, Dar es Salaam."]]]
+};
+
+const sections = document.querySelectorAll("body > section");
+const box = document.createElement("div");
+box.className = "pv";
+q("header").after(box);
+
+function draw() {
+  const key = location.hash.slice(1);
+  const view = views[key];
+  sections.forEach(s => s.style.display = !view || s.id === key ? "" : "none");
+  box.style.display = view ? "" : "none";
+  document.body.classList.toggle("on-page", !!view);
+  if (view) {
+    const [word, title, gold, lead, points] = view;
+    box.innerHTML = `<p class="pv-word" lang="ar" dir="rtl">${word}</p>
+      <h1>${title}<em>${gold}</em></h1><p class="pv-lead">${lead}</p>
+      <div class="pv-points">${points.map(([h, p]) => `<div><h3>${h}</h3><p>${p}</p></div>`).join("")}</div>`;
+  }
+  nav.querySelectorAll("a").forEach(a => a.classList.toggle("here", a.hash === "#" + key));
+  setTimeout(() => window.scrollTo({ top: 0, behavior: "instant" }), 0);
+}
+window.addEventListener("hashchange", draw);
+draw();
+</script>
+</body>
+</html>
